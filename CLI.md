@@ -1,2 +1,2 @@
-Welcome to the SoftwareDesign wiki!
-[[images/cli-diagram.png]]
+[[images/CLI.png]]
+[[images/CLI_class.png]]
